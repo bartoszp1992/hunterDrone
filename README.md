@@ -1,9 +1,3 @@
-need PWM:
-1. aileron L
-2. aileron R
-3. elevator
-4. rudder
-
 resource BEEPER 1 A15
 resource MOTOR 1 A00        / FREED
 resource MOTOR 2 A01        / FREED
