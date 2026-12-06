@@ -1,3 +1,4 @@
+```
 resource BEEPER 1 A15
 resource MOTOR 1 A00        / FREED
 resource MOTOR 2 A01        / FREED
@@ -30,6 +31,7 @@ resource FLASH_CS 1 C06
 resource OSD_CS 1 A08
 resource GYRO_EXTI 1 A04
 resource GYRO_CS 1 B00
+````
 
 
 
