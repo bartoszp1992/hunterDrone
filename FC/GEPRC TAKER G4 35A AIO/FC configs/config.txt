@@ -18,6 +18,7 @@ signature
 # name: HUNTER H1
 
 # resources
+resource BEEPER 1 NONE
 resource MOTOR 1 A02
 resource MOTOR 2 A03
 resource MOTOR 3 NONE
@@ -33,6 +34,7 @@ resource I2C_SDA 1 NONE
 resource SPI_SCK 3 NONE
 resource SPI_SDI 3 NONE
 resource SPI_SDO 3 NONE
+resource PINIO 1 A15
 
 # timer
 timer B06 AF2
@@ -64,7 +66,14 @@ mmix 1  1.000  0.000  0.000  0.000
 # servo mixer
 smix 0 2 0 -100 0 0 100 0
 smix 1 3 1 100 0 0 100 0
-smix 2 4 2 100 0 0 100 0
+smix 2 4 6 -100 0 0 100 0
+
+# led
+led 0 7,8::AB:11
+
+# mode_color
+mode_color 6 0 11
+mode_color 6 1 6
 
 # aux
 aux 0 0 1 1300 2100 0 0
@@ -73,8 +82,9 @@ aux 2 3 0 1700 2100 0 0
 aux 3 12 2 1700 2100 0 0
 aux 4 27 4 1700 2100 1 0
 aux 5 11 0 1700 2100 0 0
-aux 6 28 2 900 1700 0 0
-aux 7 39 3 1700 2100 1 0
+aux 6 15 6 1700 2100 0 0
+aux 7 28 2 900 1700 0 0
+aux 8 39 3 1700 2100 1 0
 
 # master
 set dyn_notch_count = 1
@@ -86,11 +96,17 @@ set rx_uart = UART4
 set dshot_bidir = ON
 set motor_pwm_protocol = DSHOT300
 set failsafe_switch_mode = STAGE2
+set failsafe_procedure = GPS-RESCUE
 set align_board_yaw = 0
 set ibata_scale = 100
 set small_angle = 180
 set gps_ublox_use_galileo = ON
 set gps_uart = LPUART1
+set gps_rescue_allow_arming_without_fix = ON
+set ap_wing_cruise_throttle = 35
+set ap_wing_min_throttle = 15
+set ap_wing_max_throttle = 70
+set ap_wing_cruise_speed = 55
 set osd_warn_bitmask = 270333
 set osd_cap_alarm = 400
 set osd_vbat_pos = 6593
@@ -102,7 +118,7 @@ set osd_throttle_pos = 3181
 set osd_crosshairs_pos = 6457
 set osd_ah_sbar_pos = 4410
 set osd_ah_pos = 6330
-set osd_current_pos = 2529
+set osd_current_pos = 6625
 set osd_mah_drawn_pos = 6529
 set osd_craft_name_pos = 6144
 set osd_pilot_name_pos = 7176
@@ -112,7 +128,7 @@ set osd_gps_lat_pos = 81
 set osd_gps_sats_pos = 7693
 set osd_home_dir_pos = 7459
 set osd_home_dist_pos = 7629
-set osd_flight_dist_pos = 3501
+set osd_flight_dist_pos = 7597
 set osd_compass_bar_pos = 6166
 set osd_altitude_pos = 7661
 set osd_power_pos = 289
@@ -157,7 +173,7 @@ battery_profile 0
 
 # battery_profile 0
 set bat_capacity = 650
-set vbat_max_cell_voltage = 435
+set vbat_max_cell_voltage = 440
 
 battery_profile 1
 
