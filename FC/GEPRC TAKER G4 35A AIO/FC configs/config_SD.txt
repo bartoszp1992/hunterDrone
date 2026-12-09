@@ -104,7 +104,7 @@ vtxtable powerlabels 25 200 600 1W6 MAX
 # master
 set dyn_notch_count = 1
 set dyn_notch_q = 500
-set acc_calibration = -63,-23,-2,1
+set acc_calibration = 0,-70,-9,1
 set mag_hardware = NONE
 set baro_hardware = NONE
 set rx_uart = UART4
@@ -168,12 +168,11 @@ set osd_wp_direction_pos = 491
 set osd_wp_next_number_pos = 491
 set osd_wp_eta_pos = 491
 set vtx_band = 5
-set vtx_channel = 1
-set vtx_power = 1
-set vtx_low_power_disarm = ON
+set vtx_channel = 4
+set vtx_power = 5
 set vtx_type = TRAMP
 set vtx_uart = UART1
-set vtx_freq = 5658
+set vtx_freq = 5769
 set vcd_video_system = PAL
 set pinio_config = 129,1,1,1
 set pinio_box = 39,255,255,255
@@ -210,7 +209,7 @@ battery_profile 1
 battery_profile 2
 
 # restore original rateprofile selection
-rateprofile 0
+rateprofile 3
 
 # restore original battery_profile selection
 battery_profile 0
