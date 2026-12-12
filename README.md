@@ -47,10 +47,12 @@ This repository includes third-party firmware binaries used by this FPV drone.
 
 Versions:
 - `2026.12.1`
+- `2026.12.2`
 
 Included firmware:
 
 - `betaflight_2026.12.1_STM32G474_TAKERG4AIO_472f7a2b.hex`
+- `betaflight_2026.12.2_STM32G474_TAKERG4AIO_d3f386e7.hex`
 
 These firmware files were generated using the official Betaflight Cloud
 Build service.
