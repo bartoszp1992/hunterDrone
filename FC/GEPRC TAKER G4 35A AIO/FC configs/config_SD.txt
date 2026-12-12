@@ -15,7 +15,7 @@ manufacturer_id GEPR
 mcu_id 003400414834501720383438
 signature 
 
-# name: HUNTER H1
+# name: PHOENIX
 
 # resources
 resource BEEPER 1 NONE
@@ -70,6 +70,8 @@ smix 2 4 6 -100 0 0 100 0
 
 # led
 led 0 7,8::AB:11
+led 1 0,8::C:2
+led 2 14,8::C:6
 
 # mode_color
 mode_color 6 0 11
@@ -101,6 +103,10 @@ vtxtable powerlevels 5
 vtxtable powervalues 25 200 600 1600 2500
 vtxtable powerlabels 25 200 600 1W6 MAX
 
+# vtx
+vtx 0 1 0 0 1 900 1300
+vtx 1 1 0 0 5 1300 2100
+
 # master
 set dyn_notch_count = 1
 set dyn_notch_q = 500
@@ -124,28 +130,28 @@ set ap_wing_max_throttle = 70
 set ap_wing_cruise_speed = 55
 set osd_warn_bitmask = 270333
 set osd_cap_alarm = 400
-set osd_vbat_pos = 6529
-set osd_link_quality_pos = 6263
-set osd_tim_2_pos = 6231
+set osd_vbat_pos = 6562
+set osd_link_quality_pos = 6262
+set osd_tim_2_pos = 6230
 set osd_flymode_pos = 6604
-set osd_g_force_pos = 2113
+set osd_g_force_pos = 6209
 set osd_throttle_pos = 2200
 set osd_crosshairs_pos = 6381
 set osd_ah_sbar_pos = 6382
 set osd_ah_pos = 6254
-set osd_current_pos = 6560
-set osd_mah_drawn_pos = 6464
+set osd_current_pos = 6593
+set osd_mah_drawn_pos = 6531
 set osd_craft_name_pos = 6177
-set osd_pilot_name_pos = 6194
+set osd_pilot_name_pos = 6193
 set osd_gps_speed_pos = 6508
 set osd_gps_lon_pos = 65
 set osd_gps_lat_pos = 81
 set osd_gps_sats_pos = 6615
 set osd_home_dir_pos = 6391
-set osd_home_dist_pos = 6551
-set osd_flight_dist_pos = 6519
+set osd_home_dist_pos = 6549
+set osd_flight_dist_pos = 6517
 set osd_compass_bar_pos = 6250
-set osd_altitude_pos = 6582
+set osd_altitude_pos = 6581
 set osd_power_pos = 289
 set osd_warnings_pos = 14761
 set osd_avg_cell_voltage_pos = 6241
@@ -154,6 +160,7 @@ set osd_disarmed_pos = 6443
 set osd_core_temp_pos = 2401
 set osd_stick_overlay_left_pos = 129
 set osd_stick_overlay_right_pos = 149
+set osd_camera_frame_pos = 67
 set osd_sys_goggle_voltage_pos = 129
 set osd_stat_bitmask = 397246
 set osd_profile = 2
@@ -169,14 +176,14 @@ set osd_wp_next_number_pos = 491
 set osd_wp_eta_pos = 491
 set vtx_band = 5
 set vtx_channel = 4
-set vtx_power = 5
+set vtx_power = 1
 set vtx_type = TRAMP
 set vtx_uart = UART1
 set vtx_freq = 5769
 set vcd_video_system = PAL
 set pinio_config = 129,1,1,1
 set pinio_box = 39,255,255,255
-set craft_name = HUNTER H1
+set craft_name = PHOENIX
 set pilot_name = BART SQ5SAZ
 
 profile 0
@@ -201,18 +208,26 @@ rateprofile 3
 battery_profile 0
 
 # battery_profile 0
+set battery_profile_name = lava II
 set bat_capacity = 650
 set vbat_max_cell_voltage = 440
 
 battery_profile 1
 
+# battery_profile 1
+set battery_profile_name = dualsky
+set bat_capacity = 1800
+set vbat_max_cell_voltage = 440
+set vbat_min_cell_voltage = 310
+set vbat_warning_cell_voltage = 320
+
 battery_profile 2
 
 # restore original rateprofile selection
-rateprofile 3
+rateprofile 0
 
 # restore original battery_profile selection
-battery_profile 0
+battery_profile 1
 
 # save configuration
 save
