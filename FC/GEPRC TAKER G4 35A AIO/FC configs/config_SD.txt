@@ -1,7 +1,7 @@
 
 # version
-# Betaflight / STM32G474 (G474) 2026.12.1 Dec  4 2026 / 19:44:00 (f788303e0) MSP API: 1.49
-# config rev: 7ae8fa2
+# Betaflight / STM32G474 (G474) 2026.12.2 Dec 12 2026 / 19:15:34 (f2dcc029b) MSP API: 1.49
+# config rev: a2e4725
 # config reset: CLI
 
 # start the command batch
@@ -103,14 +103,10 @@ vtxtable powerlevels 5
 vtxtable powervalues 25 200 600 1600 2500
 vtxtable powerlabels 25 200 600 1W6 MAX
 
-# vtx
-vtx 0 1 0 0 1 900 1300
-vtx 1 1 0 0 5 1300 2100
-
 # master
 set dyn_notch_count = 1
 set dyn_notch_q = 500
-set acc_calibration = 0,-70,-9,1
+set acc_calibration = -554,-87,-79,1
 set mag_hardware = NONE
 set baro_hardware = NONE
 set rx_uart = UART4
@@ -123,11 +119,12 @@ set ibata_scale = 100
 set small_angle = 180
 set gps_ublox_use_galileo = ON
 set gps_uart = LPUART1
+set gps_rescue_ascend_rate = 400
 set gps_rescue_allow_arming_without_fix = ON
-set ap_wing_cruise_throttle = 35
-set ap_wing_min_throttle = 15
-set ap_wing_max_throttle = 70
-set ap_wing_cruise_speed = 55
+set ap_wing_cruise_throttle = 45
+set ap_wing_max_throttle = 85
+set ap_wing_max_climb_angle = 30
+set ap_wing_max_climb_rate = 45
 set osd_warn_bitmask = 270333
 set osd_cap_alarm = 400
 set osd_vbat_pos = 6562
@@ -136,7 +133,7 @@ set osd_tim_2_pos = 6230
 set osd_flymode_pos = 6604
 set osd_g_force_pos = 6209
 set osd_throttle_pos = 2200
-set osd_vtx_channel_pos = 20834
+set osd_vtx_channel_pos = 16738
 set osd_crosshairs_pos = 6381
 set osd_ah_sbar_pos = 6382
 set osd_ah_pos = 6254
@@ -152,7 +149,7 @@ set osd_home_dir_pos = 6391
 set osd_home_dist_pos = 6549
 set osd_flight_dist_pos = 6517
 set osd_compass_bar_pos = 6250
-set osd_altitude_pos = 6581
+set osd_altitude_pos = 22965
 set osd_power_pos = 289
 set osd_warnings_pos = 14761
 set osd_avg_cell_voltage_pos = 6241
@@ -177,7 +174,7 @@ set osd_wp_next_number_pos = 491
 set osd_wp_eta_pos = 491
 set vtx_band = 5
 set vtx_channel = 4
-set vtx_power = 1
+set vtx_power = 5
 set vtx_type = TRAMP
 set vtx_uart = UART1
 set vtx_freq = 5769
