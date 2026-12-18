@@ -106,7 +106,7 @@ set gps_ublox_use_galileo = ON
 set gps_uart = LPUART1
 set gps_rescue_alt_mode = FIXED_ALT
 set gps_rescue_allow_arming_without_fix = ON
-set ap_wing_cruise_throttle = 58
+set ap_wing_cruise_throttle = 40
 set ap_wing_max_climb_angle = 30
 set osd_warn_bitmask = 270333
 set osd_cap_alarm = 400
@@ -154,6 +154,24 @@ set pilot_name = BART SQ5SAZ
 profile 0
 
 profile 1
+
+# profile 1
+set p_pitch = 37
+set i_pitch = 67
+set d_pitch = 21
+set f_pitch = 99
+set p_roll = 35
+set i_roll = 63
+set d_roll = 19
+set f_roll = 95
+set p_yaw = 35
+set i_yaw = 63
+set f_yaw = 95
+set d_max_roll = 24
+set d_max_pitch = 27
+set simplified_master_multiplier = 80
+set simplified_d_gain = 80
+set simplified_d_max_gain = 80
 
 profile 2
 
